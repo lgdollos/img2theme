@@ -1,0 +1,9 @@
+node_modules
+dist
+.git
+refactor
+refs
+.DS_Store
+.claude
+.cursor
+*.local

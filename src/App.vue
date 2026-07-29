@@ -207,7 +207,7 @@ async function handleDownload() {
           <Sun v-if="isAppDarkMode" class="w-4 h-4" />
           <Moon v-else class="w-4 h-4" />
         </button>
-        <a href="https://github.com" target="_blank" class="text-zinc-500 hover:text-zinc-900 dark:hover:text-zinc-200 transition-colors">
+        <a href="https://github.com/lgdollos/img2theme" target="_blank" rel="noopener noreferrer" class="text-zinc-500 hover:text-zinc-900 dark:hover:text-zinc-200 transition-colors">
           <svg 
             xmlns="http://www.w3.org/2000/svg" 
             width="24" 
